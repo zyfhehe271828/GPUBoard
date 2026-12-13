@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+
+# Per-user Xcode state and build products
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+*.dSYM.zip
+*.app/
+*.ipa
+*.ips
+*.profraw
+
+# Local connections, credentials and signing material
+.env
+.env.*
+!.env.example
+*.local.json
+*.local.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.p12
+*.p8
+*.key
+*.pem
+*.keychain*
+.ssh/
+id_rsa*
+id_ed25519*
+
+# Python and temporary runtime data
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+*.log
+*.bak
+*.swp
+*.tmp
+/runs/
+/outputs/
+/work/
